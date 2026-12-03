@@ -1,6 +1,6 @@
 #Participantes:
-Jamilly Mirelly Paulino Eloi RA: 156088
-Juan André da Silva RA: 157940
+- Jamilly Mirelly Paulino Eloi RA: 156088
+- Juan André da Silva RA: 157940
 Maria Vitoria Oliveira de Carvalho RA: 157718
 Rafael Henrique Souza Ribeiro RA: 157584
 Rony Vieira da Silva Alves RA: 158093
